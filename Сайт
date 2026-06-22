@@ -1,0 +1,340 @@
+```html
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Пристань | Відпочинок у Біляївці</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    color:#333;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('hero.jpg') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#d4a373;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+}
+
+.about{
+    background:#f8f8f8;
+}
+
+.about p{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    text-align:center;
+}
+
+.service h3{
+    margin-bottom:15px;
+}
+
+.gallery{
+    background:#f8f8f8;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:15px;
+}
+
+.gallery-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.features{
+    background:#1f3b4d;
+    color:white;
+}
+
+.features ul{
+    list-style:none;
+    max-width:700px;
+    margin:auto;
+}
+
+.features li{
+    padding:12px 0;
+    font-size:1.1rem;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-info{
+    margin-top:20px;
+    font-size:1.1rem;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+.section-title{
+    font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+<div class="container">
+<h1>Пристань</h1>
+
+<p>
+Відпочинок на природі в Біляївці.
+Комфортні будиночки, риболовля, чан,
+баня, басейн та мангальна зона для
+незабутніх вихідних.
+</p>
+
+<a href="#contact" class="btn">
+Забронювати відпочинок
+</a>
+
+</div>
+</header>
+
+<section class="about">
+<div class="container">
+
+<h2 class="section-title">
+Ласкаво просимо до «Пристані»
+</h2>
+
+<p>
+Шукаєте місце для спокійного відпочинку
+з родиною або друзями? «Пристань» —
+це затишний комплекс у Біляївці, де
+поєднуються комфорт, природа та
+можливість якісно провести час далеко
+від міської метушні.
+</p>
+
+</div>
+</section>
+
+<section>
+<div class="container">
+
+<h2 class="section-title">
+Наші послуги
+</h2>
+
+<div class="services-grid">
+
+<div class="service">
+<h3>🏡 Будиночки</h3>
+<p>Комфортне проживання до 6 гостей.</p>
+</div>
+
+<div class="service">
+<h3>🎣 Риболовля</h3>
+<p>Чудове місце для любителів риболовлі.</p>
+</div>
+
+<div class="service">
+<h3>♨️ Баня</h3>
+<p>Справжній релакс та оздоровлення.</p>
+</div>
+
+<div class="service">
+<h3>🔥 Чан</h3>
+<p>Гарячий чан просто неба.</p>
+</div>
+
+<div class="service">
+<h3>🏊 Басейн</h3>
+<p>Освіження та відпочинок у спекотні дні.</p>
+</div>
+
+<div class="service">
+<h3>🍖 Мангальна зона</h3>
+<p>Все необхідне для приготування страв на вогні.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="gallery">
+
+<div class="container">
+
+<h2 class="section-title">
+Галерея
+</h2>
+
+<div class="gallery-grid">
+
+<img src="gallery1.jpg">
+<img src="gallery2.jpg">
+<img src="gallery3.jpg">
+<img src="gallery4.jpg">
+<img src="gallery5.jpg">
+<img src="gallery6.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<section class="features">
+
+<div class="container">
+
+<h2 class="section-title">
+Чому обирають нас
+</h2>
+
+<ul>
+<li>✓ Будиночки на 6 спальних місць</li>
+<li>✓ Велика територія для відпочинку</li>
+<li>✓ Басейн та чан</li>
+<li>✓ Баня для компаній</li>
+<li>✓ Риболовля</li>
+<li>✓ Мангальна зона з усім необхідним</li>
+<li>✓ Тиха та мальовнича локація</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2 class="section-title">
+Контакти
+</h2>
+
+<div class="contact-info">
+
+<p><strong>Комплекс відпочинку «Пристань»</strong></p>
+
+<p>📍 Біляївка</p>
+
+<p>📞 +38 (___) ___-__-__</p>
+
+<p>✉ info@prystan.ua</p>
+
+<p>Instagram: @prystan_biliaivka</p>
+
+</div>
+
+<a href="tel:+380000000000" class="btn">
+Зателефонувати
+</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Пристань. Усі права захищені.
+</footer>
+
+</body>
+</html>
+```
